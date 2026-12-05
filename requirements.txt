@@ -1,0 +1,4 @@
+aiogram>=3.0.0
+aiohttp>=3.8.0
+py-sampquery>=0.0.6
+trio>=0.25.0
